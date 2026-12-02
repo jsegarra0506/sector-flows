@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02 08:00 UTC",
+  "generated_utc": "2026-12-02 17:08 UTC",
   "source": "State Street (SSGA) daily NAV history files; flow = change in shares outstanding x NAV",
-  "funds_ok": 11,
+  "funds_ok": 13,
   "funds": {
     "XLK": {
       "sector": "Technology",
@@ -565,22 +565,18 @@
     },
     "XLRE": {
       "sector": "Real Estate",
-      "latest_date": "2026-11-30",
-      "nav": 43.7002,
-      "shares_outstanding": 188800000,
-      "aum_usd": 8250606256.0,
-      "flow_last_5_days_usd": -30787411.0,
-      "last_5_days_from": "2026-11-23",
-      "last_5_days_to": "2026-11-30",
+      "latest_date": "2026-12-01",
+      "nav": 43.5787,
+      "shares_outstanding": 187950000,
+      "aum_usd": 8190614410.0,
+      "flow_last_5_days_usd": 33007951.0,
+      "last_5_days_from": "2026-11-24",
+      "last_5_days_to": "2026-12-01",
       "flow_last_completed_week_usd": -11122301.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-16",
-          "flow_usd": 0.0
-        },
         {
           "date": "2026-11-17",
           "flow_usd": 21790132.0
@@ -616,6 +612,122 @@
         {
           "date": "2026-11-30",
           "flow_usd": -19665110.0
+        },
+        {
+          "date": "2026-12-01",
+          "flow_usd": -37041885.0
+        }
+      ]
+    },
+    "SPYV": {
+      "sector": "S&P 500 Value",
+      "latest_date": "2026-12-01",
+      "nav": 63.8971,
+      "shares_outstanding": 602252864,
+      "aum_usd": 38482182568.0,
+      "flow_last_5_days_usd": 82430237.0,
+      "last_5_days_from": "2026-11-24",
+      "last_5_days_to": "2026-12-01",
+      "flow_last_completed_week_usd": 111334634.0,
+      "week_from": "2026-11-23",
+      "week_to": "2026-11-27",
+      "week_trading_days_found": 4,
+      "daily_last_10": [
+        {
+          "date": "2026-11-17",
+          "flow_usd": -6339182.0
+        },
+        {
+          "date": "2026-11-18",
+          "flow_usd": -15757890.0
+        },
+        {
+          "date": "2026-11-19",
+          "flow_usd": -12409328.0
+        },
+        {
+          "date": "2026-11-20",
+          "flow_usd": 36594560.0
+        },
+        {
+          "date": "2026-11-23",
+          "flow_usd": -6238982.0
+        },
+        {
+          "date": "2026-11-24",
+          "flow_usd": -6276916.0
+        },
+        {
+          "date": "2026-11-25",
+          "flow_usd": 59945656.0
+        },
+        {
+          "date": "2026-11-27",
+          "flow_usd": 63904876.0
+        },
+        {
+          "date": "2026-11-30",
+          "flow_usd": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "flow_usd": -35143379.0
+        }
+      ]
+    },
+    "SPYG": {
+      "sector": "S&P 500 Growth",
+      "latest_date": "2026-12-01",
+      "nav": 111.932,
+      "shares_outstanding": 464750108,
+      "aum_usd": 52020388175.0,
+      "flow_last_5_days_usd": 317027060.0,
+      "last_5_days_from": "2026-11-24",
+      "last_5_days_to": "2026-12-01",
+      "flow_last_completed_week_usd": 276404857.0,
+      "week_from": "2026-11-23",
+      "week_to": "2026-11-27",
+      "week_trading_days_found": 4,
+      "daily_last_10": [
+        {
+          "date": "2026-11-17",
+          "flow_usd": 55396436.0
+        },
+        {
+          "date": "2026-11-18",
+          "flow_usd": 5544811.0
+        },
+        {
+          "date": "2026-11-19",
+          "flow_usd": 59528840.0
+        },
+        {
+          "date": "2026-11-20",
+          "flow_usd": 86944753.0
+        },
+        {
+          "date": "2026-11-23",
+          "flow_usd": 71153852.0
+        },
+        {
+          "date": "2026-11-24",
+          "flow_usd": 10784417.0
+        },
+        {
+          "date": "2026-11-25",
+          "flow_usd": 74758478.0
+        },
+        {
+          "date": "2026-11-27",
+          "flow_usd": 119708110.0
+        },
+        {
+          "date": "2026-11-30",
+          "flow_usd": 11037295.0
+        },
+        {
+          "date": "2026-12-01",
+          "flow_usd": 100738760.0
         }
       ]
     }

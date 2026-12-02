@@ -1,4 +1,4 @@
-Sector SPDR flows - generated 2026-12-02 08:00 UTC
+Sector SPDR flows - generated 2026-12-02 17:08 UTC
 
 XLK Technology: data to 2026-12-01 | AUM $112.7B | last 5 days $+1,006M (0.9%) | week 2026-11-23..2026-11-27 $+1,219M (1.1%)
 XLF Financials: data to 2026-12-01 | AUM $53.4B | last 5 days $+640M (1.2%) | week 2026-11-23..2026-11-27 $+1,152M (2.2%)
@@ -10,4 +10,6 @@ XLP Consumer Staples: data to 2026-12-01 | AUM $16.4B | last 5 days $+1,315M (8.
 XLU Utilities: data to 2026-12-01 | AUM $23.4B | last 5 days $-241M (-1.0%) | week 2026-11-23..2026-11-27 $-206M (-0.9%)
 XLC Communication Services: data to 2026-12-01 | AUM $22.8B | last 5 days $-230M (-1.0%) | week 2026-11-23..2026-11-27 $-184M (-0.8%)
 XLB Materials: data to 2026-12-01 | AUM $7.9B | last 5 days $-285M (-3.6%) | week 2026-11-23..2026-11-27 $-228M (-2.9%)
-XLRE Real Estate: data to 2026-11-30 | AUM $8.3B | last 5 days $-31M (-0.4%) | week 2026-11-23..2026-11-27 $-11M (-0.1%)
+XLRE Real Estate: data to 2026-12-01 | AUM $8.2B | last 5 days $+33M (0.4%) | week 2026-11-23..2026-11-27 $-11M (-0.1%)
+SPYV S&P 500 Value: data to 2026-12-01 | AUM $38.5B | last 5 days $+82M (0.2%) | week 2026-11-23..2026-11-27 $+111M (0.3%)
+SPYG S&P 500 Growth: data to 2026-12-01 | AUM $52.0B | last 5 days $+317M (0.6%) | week 2026-11-23..2026-11-27 $+276M (0.5%)
