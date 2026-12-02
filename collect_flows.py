@@ -31,6 +31,8 @@ FUNDS = {
     "XLC": "Communication Services",
     "XLB": "Materials",
     "XLRE": "Real Estate",
+    "SPYV": "S&P 500 Value",
+    "SPYG": "S&P 500 Growth",
 }
 
 URLS = [
