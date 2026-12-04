@@ -1,26 +1,22 @@
 {
-  "generated_utc": "2026-12-04 02:23 UTC",
+  "generated_utc": "2026-12-04 19:04 UTC",
   "source": "State Street (SSGA) daily NAV history files; flow = change in shares outstanding x NAV",
   "funds_ok": 13,
   "funds": {
     "XLK": {
       "sector": "Technology",
-      "latest_date": "2026-12-02",
-      "nav": 164.0036,
-      "shares_outstanding": 682061794,
-      "aum_usd": 111860597823.0,
-      "flow_last_5_days_usd": 966130061.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 167.0812,
+      "shares_outstanding": 683011794,
+      "aum_usd": 114118436303.0,
+      "flow_last_5_days_usd": 821051690.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": 1219211286.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -303018600.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 425904062.0
@@ -56,27 +52,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 180403973.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 158727149.0
         }
       ]
     },
     "XLF": {
       "sector": "Financials",
-      "latest_date": "2026-12-02",
-      "nav": 57.1961,
-      "shares_outstanding": 929445427,
-      "aum_usd": 53160649869.0,
-      "flow_last_5_days_usd": -557634582.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 56.6029,
+      "shares_outstanding": 934095427,
+      "aum_usd": 52872530595.0,
+      "flow_last_5_days_usd": -562758395.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": 1151729121.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -183426324.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": -38905833.0
@@ -112,27 +108,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": -580540374.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 263203587.0
         }
       ]
     },
     "XLE": {
       "sector": "Energy",
-      "latest_date": "2026-12-02",
-      "nav": 63.6135,
-      "shares_outstanding": 631548400,
-      "aum_usd": 40175024353.0,
-      "flow_last_5_days_usd": 238043600.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 62.8152,
+      "shares_outstanding": 631148400,
+      "aum_usd": 39645698459.0,
+      "flow_last_5_days_usd": 206831404.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -329104815.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": 52110405.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": -727653329.0
@@ -168,27 +164,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 162214507.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": -25126071.0
         }
       ]
     },
     "XLV": {
       "sector": "Health Care",
-      "latest_date": "2026-12-02",
-      "nav": 183.7195,
-      "shares_outstanding": 259515324,
-      "aum_usd": 47678022713.0,
-      "flow_last_5_days_usd": -609051683.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 182.5379,
+      "shares_outstanding": 258915324,
+      "aum_usd": 47261861333.0,
+      "flow_last_5_days_usd": -94296463.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -781495100.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -244616611.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": -328276710.0
@@ -224,27 +220,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 45929872.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": -109522744.0
         }
       ]
     },
     "XLI": {
       "sector": "Industrials",
-      "latest_date": "2026-12-02",
-      "nav": 170.8446,
-      "shares_outstanding": 182476000,
-      "aum_usd": 31175039047.0,
-      "flow_last_5_days_usd": 198494187.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 172.3101,
+      "shares_outstanding": 182726000,
+      "aum_usd": 31485534602.0,
+      "flow_last_5_days_usd": -2805003.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -77947085.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -156455892.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 161333944.0
@@ -280,27 +276,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 42711150.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 43077524.0
         }
       ]
     },
     "XLY": {
       "sector": "Consumer Discretionary",
-      "latest_date": "2026-12-02",
-      "nav": 121.2849,
-      "shares_outstanding": 197456504,
-      "aum_usd": 23948483851.0,
-      "flow_last_5_days_usd": 803411512.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 120.7612,
+      "shares_outstanding": 199506504,
+      "aum_usd": 24092636651.0,
+      "flow_last_5_days_usd": 951116681.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -75664896.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -220562126.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 168001009.0
@@ -336,27 +332,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 127349100.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 247560376.0
         }
       ]
     },
     "XLP": {
       "sector": "Consumer Staples",
-      "latest_date": "2026-12-02",
-      "nav": 91.6318,
-      "shares_outstanding": 175921809,
-      "aum_usd": 16120039758.0,
-      "flow_last_5_days_usd": 531084215.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 91.691,
+      "shares_outstanding": 175021809,
+      "aum_usd": 16047929940.0,
+      "flow_last_5_days_usd": 190165083.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": 994160969.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -428697307.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 143804389.0
@@ -392,27 +388,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": -513138326.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": -82521927.0
         }
       ]
     },
     "XLU": {
       "sector": "Utilities",
-      "latest_date": "2026-12-02",
-      "nav": 44.5052,
-      "shares_outstanding": 534498320,
-      "aum_usd": 23787975477.0,
-      "flow_last_5_days_usd": 44253185.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 44.6303,
+      "shares_outstanding": 535248320,
+      "aum_usd": 23888308083.0,
+      "flow_last_5_days_usd": 45025846.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -205758500.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": 0.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 62375603.0
@@ -448,27 +444,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 31153667.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 33472746.0
         }
       ]
     },
     "XLC": {
       "sector": "Communication Services",
-      "latest_date": "2026-12-02",
-      "nav": 110.5177,
-      "shares_outstanding": 205000000,
-      "aum_usd": 22656137520.0,
-      "flow_last_5_days_usd": -206050054.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 108.6387,
+      "shares_outstanding": 204950000,
+      "aum_usd": 22265499516.0,
+      "flow_last_5_days_usd": -153532154.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -184132179.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": 26401778.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 256860910.0
@@ -504,27 +500,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": -44207098.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": -5431934.0
         }
       ]
     },
     "XLB": {
       "sector": "Materials",
-      "latest_date": "2026-12-02",
-      "nav": 51.5278,
-      "shares_outstanding": 155947450,
-      "aum_usd": 8035635252.0,
-      "flow_last_5_days_usd": -150852660.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 52.186,
+      "shares_outstanding": 157147450,
+      "aum_usd": 8200891326.0,
+      "flow_last_5_days_usd": 126783643.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -227656662.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": 60524506.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 0.0
@@ -560,27 +556,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 123666816.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 62623158.0
         }
       ]
     },
     "XLRE": {
       "sector": "Real Estate",
-      "latest_date": "2026-12-02",
-      "nav": 43.8019,
-      "shares_outstanding": 189050000,
-      "aum_usd": 8280741255.0,
-      "flow_last_5_days_usd": 57295485.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 43.9154,
+      "shares_outstanding": 189200000,
+      "aum_usd": 8308784977.0,
+      "flow_last_5_days_usd": 4681341.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": -11122301.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": 0.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 0.0
@@ -616,27 +612,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 48182044.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 6587303.0
         }
       ]
     },
     "SPYV": {
       "sector": "S&P 500 Value",
-      "latest_date": "2026-12-02",
-      "nav": 64.1923,
-      "shares_outstanding": 602402864,
-      "aum_usd": 38669616933.0,
-      "flow_last_5_days_usd": 98335996.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 64.1893,
+      "shares_outstanding": 601252864,
+      "aum_usd": 38594025716.0,
+      "flow_last_5_days_usd": -35427403.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": 111334634.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": -15757890.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": -12409328.0
@@ -672,27 +668,27 @@
         {
           "date": "2026-12-02",
           "flow_usd": 9628843.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": -73817743.0
         }
       ]
     },
     "SPYG": {
       "sector": "S&P 500 Growth",
-      "latest_date": "2026-12-02",
-      "nav": 111.4089,
-      "shares_outstanding": 465250108,
-      "aum_usd": 51833006944.0,
-      "flow_last_5_days_usd": 361947097.0,
-      "last_5_days_from": "2026-11-25",
-      "last_5_days_to": "2026-12-02",
+      "latest_date": "2026-12-03",
+      "nav": 111.5638,
+      "shares_outstanding": 466150108,
+      "aum_usd": 52005495133.0,
+      "flow_last_5_days_usd": 387596074.0,
+      "last_5_days_from": "2026-11-27",
+      "last_5_days_to": "2026-12-03",
       "flow_last_completed_week_usd": 276404857.0,
       "week_from": "2026-11-23",
       "week_to": "2026-11-27",
       "week_trading_days_found": 4,
       "daily_last_10": [
-        {
-          "date": "2026-11-18",
-          "flow_usd": 5544811.0
-        },
         {
           "date": "2026-11-19",
           "flow_usd": 59528840.0
@@ -728,6 +724,10 @@
         {
           "date": "2026-12-02",
           "flow_usd": 55704454.0
+        },
+        {
+          "date": "2026-12-03",
+          "flow_usd": 100407454.0
         }
       ]
     }
