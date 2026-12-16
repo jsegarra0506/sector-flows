@@ -1,4 +1,4 @@
-Sector SPDR flows - generated 2026-12-16 12:45 UTC
+Sector SPDR flows - generated 2026-12-16 19:55 UTC
 
 XLK Technology: data to 2026-12-15 | AUM $104.1B | last 5 days $-430M (-0.4%) | week 2026-12-07..2026-12-11 $-146M (-0.1%)
 XLF Financials: data to 2026-12-15 | AUM $48.1B | last 5 days $-896M (-1.9%) | week 2026-12-07..2026-12-11 $-584M (-1.2%)
